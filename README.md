@@ -1,9 +1,19 @@
-# JL105 Clan Site Concepts
+# JL105 Clan Site
 
-Static bilingual RU-first website concepts for Justice League 105th.
+Статический сайт-концепт для клана Justice League 105th.
 
-- `index.html`: concept selector
-- `variant-2.html`: strict / minimalist concept
-- `variant-3.html`: vehicle-focused assault concept
+Русский язык основной, английский доступен через переключатель `RU / EN` в шапке страниц.
 
-The site is a fan clan concept and is not affiliated with EA or DICE.
+## Страницы
+
+- `index.html` - выбор концепта
+- `variant-2.html` - строгий и минималистичный вариант
+- `variant-3.html` - более боевой вариант с упором на технику и операции
+
+## Запуск
+
+Сайт не требует сборки. Достаточно открыть `index.html` в браузере или отдать папку через любой статический веб-сервер.
+
+## Примечание
+
+Это фанатский клановый концепт. Сайт не аффилирован с EA или DICE.
